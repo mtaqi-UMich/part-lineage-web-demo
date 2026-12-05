@@ -1,0 +1,30 @@
+{
+  "name": "part-lineage-web-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Demo with synthetic data. Contains no GM data.",
+  "scripts": {
+    "data": "python3 scripts/make_data.py",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "qr": "node scripts/make_qr.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "qrcode": "^1.5.4",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^4.1.12"
+  }
+}
